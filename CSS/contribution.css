@@ -1,0 +1,161 @@
+@import "config.css";
+@import "header.css";
+@import "footer.css";
+
+.area-icon-btn {
+  background-color: #e8ebf0;
+  padding: 4px;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+.area-icon-btn img {
+  width: 25px;
+  height: auto;
+}
+
+.area-content {
+  display: flex;
+  width: 100%;
+  padding: 30px 10px;
+}
+
+.title {
+  text-align: center;
+  padding: 10px 0px;
+  font-family: "montserrat-bold", sans-serif;
+}
+
+.title strong {
+  color: #0093a0;
+  font-family: "montserrat-bold", sans-serif;
+}
+
+.area-image,
+.area-form {
+  flex: 1;
+}
+
+.area-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.area-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.area-form h4 {
+  font-weight: normal;
+  padding: 15px 0px;
+  background-color: #fcfcfc;
+  font-size: 18px;
+  font-family: "montserrat-mediumitalic", sans-serif;
+}
+
+.form {
+  width: 100%;
+  height: auto;
+  padding: 0px 10px;
+}
+
+.area-form-01,
+.area-form-02,
+.area-form-03,
+.area-form-04 {
+  padding: 3px 0;
+}
+
+.form label {
+  font-size: 14px;
+}
+
+.area-image img {
+  width: 100%;
+  height: auto;
+}
+
+.area-security {
+  background-color: #001c57;
+  width: 100%;
+  height: auto;
+  padding: 4px 10px;
+  margin-bottom: 6px;
+  color: #fcfcfc;
+}
+
+.area-security span {
+  font-size: 14px;
+  font-family: "montserrat-mediumitalic", sans-serif;
+}
+
+.area-security img {
+  width: 28px;
+  height: auto;
+}
+
+@media (max-width: 768px) {
+  .area-content {
+    flex-direction: column;
+    gap: 20px;
+    padding: 24px 16px;
+  }
+
+  .area-image img {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .area-form {
+    align-items: stretch;
+  }
+
+  .area-form h4 {
+    padding: 12px 0;
+  }
+
+  .form {
+    padding: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .area-content {
+    padding: 16px 12px;
+  }
+
+  .area-form .row {
+    gap: 8px;
+  }
+
+  .area-form .row > .col-6 {
+    width: 100%;
+  }
+}
+
+@media (min-width: 1400px) {
+  .area-content {
+    max-width: 1600px;
+    margin: 0 auto;
+    gap: 48px;
+    padding: 48px 32px;
+  }
+
+  .area-image img {
+    max-height: 700px;
+    object-fit: contain;
+  }
+
+  .area-form {
+    max-width: 700px;
+  }
+
+  .form {
+    max-width: 700px;
+  }
+}

@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./CSS/project.css" />
+    <!-- BOOTSTRAP -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+    <title>Ponte Solidária</title>
+  </head>
+  <body class="body">
+    <div
+      class="modal fade"
+      id="exampleModalToggle"
+      aria-hidden="true"
+      aria-labelledby="exampleModalLabel"
+      tabindex="-1"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h1 class="modal-title fs-5" id="exampleModalLabel"></h1>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body" id="area-modal"></div>
+          <div class="modal-footer">
+            <button
+              class="btn btn-primary"
+              data-bs-target="#exampleModalToggle2"
+              data-bs-toggle="modal"
+            >
+              Quero ser voluntário
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="modal fade"
+      id="exampleModalToggle2"
+      aria-hidden="true"
+      aria-labelledby="exampleModalToggleLabel2"
+      tabindex="-1"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h1 class="modal-title fs-5" id="exampleModalToggleLabel2">
+              Confirmação de voluntário!
+            </h1>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            Falta pouco! vamos lá, confirme e ajude alguém! Caso aceite receberá
+            um email informativo. Abra e siga as instruções.
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-danger"
+              data-bs-dismiss="modal"
+            >
+              Não
+            </button>
+            <button
+              type="button"
+              class="btn btn-primary"
+              data-bs-dismiss="modal"
+            >
+              Sim
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container-main">
+      <header class="area-header">
+        <div id="logo">
+          <img
+            src="./images/logo_01.png"
+            alt="logomarca ponte solidária"
+            title="logomarca ponte solidária"
+          />
+          <div id="title_logo">
+            <span id="title">Ponte</span> <span id="subtitle">Solidária</span>
+          </div>
+        </div>
+
+        <nav id="navigation">
+          <ul id="menu-list">
+            <li><a href="./index.html">Inicio</a></li>
+            <li><a href="./about.html">Quem Somos</a></li>
+            <li>
+              <a href="./projects.html" class="menu-link-project">Projetos</a>
+            </li>
+            <li><a href="./volunteering.html">Voluntariado</a></li>
+          </ul>
+        </nav>
+
+        <div class="menu-hamburguer">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </header>
+
+      <main class="container">
+        <section class="area-title">
+          <h1>Todos por um <strong>Futuro melhor.</strong></h1>
+          <h2>
+            Conheça as instituições que transformam vidas e descubra como ajudar
+          </h2>
+        </section>
+
+        <section class="area-projects">
+          <div class="card-project active">
+            <img src="./images/todos.png" alt="aperto de mão" />
+            <p>Todos os projetos</p>
+          </div>
+
+          <div class="card-project">
+            <img src="./images/crianca.png" alt="icone de crianças" />
+            <p>Criaças e Adolescentes</p>
+          </div>
+
+          <div class="card-project">
+            <img
+              src="./images/assistencia_social.png"
+              alt="icone de assistência social"
+            />
+            <p>Assistência Social</p>
+          </div>
+
+          <div class="card-project">
+            <img
+              src="./images/inclusao_social.png"
+              alt="icone inclusão social"
+            />
+            <p>Inclusão Social</p>
+          </div>
+
+          <div class="card-project">
+            <img src="./images/saude.png" alt="icone saúde" />
+            <p>Saúde</p>
+          </div>
+        </section>
+
+        <!-- Botões de Filtros -->
+
+        <section class="area-card-project">
+          <div class="card-project">
+            <div class="area-img">
+              <img src="./images/projeto-maos.png" alt="Projeto Mãos" />
+            </div>
+
+            <div class="area-card-content">
+              <div class="area-badge">
+                <span class="area-card-project_badge">
+                  <img
+                    src="./images/crianca.png"
+                    alt="icone crianças"
+                    id="InstitutoMaos"
+                  />
+                  <p>Crianças e Adolescentes</p>
+                </span>
+                <a href="./contribution.html">Faça sua doação</a>
+              </div>
+              <h3>Instituto Mãos</h3>
+              <p class="description">
+                promover a transformação social e o desenvolvimento humano por
+                meio do voluntariado, da inclusão e do acolhimento de crianças,
+                adolescentes, famílias e pessoas em situação de vulnerabilidade.
+              </p>
+              <div class="area-button">
+                <a
+                  href="https://www.instagram.com/apaejequie_oficial/"
+                  target="_blank"
+                  id="btn-link"
+                >
+                  Projeto
+                  <img
+                    src="./images/Arrow-button.png"
+                    alt="icone flecha"
+                    id="imageLink"
+                  />
+                </a>
+                <button
+                  type="button"
+                  class="btn_link_volunteering"
+                  data-bs-toggle="modal"
+                  data-bs-target="#exampleModalToggle"
+                >
+                  Voluntariado
+                  <img src="./images/heart_white.png" alt="imagem coração" />
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-project">
+            <div class="area-img">
+              <img src="./images/AATAE.png" alt="Projeto AATAE" id="AATAE" />
+            </div>
+
+            <div class="area-card-content">
+              <div class="area-badge">
+                <span class="area-card-project_badge">
+                  <img
+                    src="./images/assistencia_social.png"
+                    alt="icone crianças"
+                    id="InstitutoMaos"
+                  />
+                  <p>Assistência Social</p>
+                </span>
+                <a href="./contribution.html">Faça sua doação</a>
+              </div>
+              <h3>Projeto AATAE</h3>
+              <p class="description">
+                O objetivo principal da AATAE é oferecer promoção gratuita da
+                saúde, prevenção ao câncer e suporte integral a pacientes
+                oncológicos e suas famílias, especialmente pessoas em situação
+                de vulnerabilidade.
+              </p>
+              <div class="area-button">
+                <a
+                  href="https://www.instagram.com/apaejequie_oficial/"
+                  target="_blank"
+                  id="btn-link"
+                >
+                  Projeto
+                  <img
+                    src="./images/Arrow-button.png"
+                    alt="icone flecha"
+                    id="imageLink"
+                  />
+                </a>
+                <button type="button" class="btn_link_volunteering">
+                  Voluntariado
+                  <img src="./images/heart_white.png" alt="imagem coração" />
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-project">
+            <div class="area-img">
+              <img src="./images/fundação-Ilis.png" alt="Fundação Ilis" />
+            </div>
+
+            <div class="area-card-content">
+              <div class="area-badge">
+                <span class="area-card-project_badge">
+                  <img
+                    src="./images/inclusao_social.png"
+                    alt="icone crianças"
+                    id="InstitutoMaos"
+                  />
+                  <p>Inclusão Social</p>
+                </span>
+                <a href="./contribution.html">Faça sua doação</a>
+              </div>
+              <h3>Projeto Ilis</h3>
+              <p class="description">
+                O ILIS - Instituto Lira de Inclusão Social é uma organização sem
+                fins lucrativos, fundada em 2011 para beneficiar crianças,
+                jovens e adultos com e sem deficiência física e intelectual.
+              </p>
+              <div class="area-button">
+                <a
+                  href="https://www.instagram.com/apaejequie_oficial/"
+                  target="_blank"
+                  id="btn-link"
+                >
+                  Projeto
+                  <img
+                    src="./images/Arrow-button.png"
+                    alt="icone flecha"
+                    id="imageLink"
+                  />
+                </a>
+                <button type="button" class="btn_link_volunteering">
+                  Voluntariado
+                  <img src="./images/heart_white.png" alt="imagem coração" />
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-project">
+            <div class="area-img">
+              <img src="./images/APAE.png" alt="Projeto APAE" id="APAE" />
+            </div>
+
+            <div class="area-card-content">
+              <div class="area-badge">
+                <span class="area-card-project_badge">
+                  <img
+                    src="./images/saude.png"
+                    alt="icone crianças"
+                    id="InstitutoMaos"
+                  />
+                  <p>Saúde</p>
+                </span>
+                <a href="./contribution.html">Faça sua doação</a>
+              </div>
+              <h3>Projeto APAE</h3>
+              <p class="description">
+                APAE (Associação de Pais e Amigos dos Excepcionais) é promover a
+                melhoria da qualidade de vida, a inclusão social e a defesa de
+                direitos das pessoas com deficiência.
+              </p>
+              <div class="area-button">
+                <a
+                  href="https://www.instagram.com/apaejequie_oficial/"
+                  target="_blank"
+                  id="btn-link"
+                >
+                  Projeto
+                  <img
+                    src="./images/Arrow-button.png"
+                    alt="icone flecha"
+                    id="imageLink"
+                  />
+                </a>
+                <button
+                  type="button"
+                  class="btn_link_volunteering"
+                  /* data-bs-target="#exampleModalToggle"
+                  data-bs-toggle="modal" */
+                >
+                  Voluntariado
+                  <img src="./images/heart_white.png" alt="imagem coração" />
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <footer>
+      <div class="area-footer">
+        <div class="area-footer-logo">
+          <img src="./images/logo_01.png" alt="logo" id="footer_logo" />
+          <p id="footer_image-title">Ponte Solidária</p>
+        </div>
+        <div class="area-social">
+          <img src="./images/whatsApp.png" alt="logo do whatsapp" />
+          <img src="./images/facebook.png" alt="logo do facebook" />
+          <img src="./images/instagram.png" alt="logo do instagram" />
+          <img src="./images/X.png" alt="logo do twitter" />
+        </div>
+        <p>© 2024 Ponte Solidária. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+
+    <script type="module" src="./JS/project.js"></script>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+      integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.min.js"
+      integrity="sha384-89aa4glufciPv46aKltztWQEmk+Tu9W2RhzXr6VcnUUEub7F8+06RcL2RYLCOHUq"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

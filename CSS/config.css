@@ -1,0 +1,62 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: "montserrat-mediumitalic";
+  src: url("../fonts/static/Montserrat-MediumItalic.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "montserrat-regular";
+  src: url("../fonts/static/Montserrat-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "montserrat-bold";
+  src: url("../fonts/static/Montserrat-Bold.ttf") format("truetype");
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100lvh;
+  font-size: 18px;
+  font-family: "montserrat-regular";
+}
+
+@media (min-width: 1400px) {
+  .container-main {
+    width: 100%;
+    max-width: 1900px;
+  }
+
+  .container-main > .container,
+  .container-main main.container {
+    width: calc(100% - 64px);
+    max-width: 1700px;
+    padding: 0 32px;
+  }
+
+  .area-header {
+    width: 100%;
+  }
+
+  .area-footer {
+    max-width: 1600px;
+  }
+
+  .area-header #navigation #menu-list li {
+    margin-left: 28px;
+  }
+
+  .area-header #navigation #menu-list li a,
+  .area-header #navigation #menu-list li .menu-link-home,
+  .area-header #navigation #menu-list li .menu-link-project,
+  .area-header #navigation #menu-list li .menu-link-about,
+  .area-header #navigation #menu-list li .menu-link-volunteering {
+    font-size: 18px;
+  }
+}

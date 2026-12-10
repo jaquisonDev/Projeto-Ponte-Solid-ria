@@ -1,0 +1,107 @@
+@import "./config.css";
+@import "./header.css";
+@import "./footer.css";
+
+.container-main > main.container-main {
+  width: calc(100% - 48px);
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 24px 0;
+}
+
+.content {
+  display: flex;
+  align-items: center;
+}
+
+.content span {
+  font-size: 1em;
+  width: 100%;
+  padding: 10px;
+}
+
+.content span h1 {
+  padding: 20px 0px;
+  font-size: 40px;
+  color: #001c57;
+  font-family: "montserrat-mediumitalc", sans-serif;
+}
+
+.area-missao,
+.area-visao {
+  /* background-color: #e8ebf0; */
+  background-color: #edf1f7;
+  margin: 20px 0px;
+  padding: 10px;
+  border-radius: 15px;
+}
+
+.area-quem-somos img,
+.area-missao img,
+.area-visao img {
+  width: 450px;
+  height: auto;
+}
+
+.area-quem-somos {
+  margin-top: 30px;
+}
+
+@media (max-width: 768px) {
+  .container-main > main.container-main {
+    width: calc(100% - 32px);
+    padding: 12px 0;
+  }
+
+  .area-quem-somos,
+  .area-missao,
+  .area-visao {
+    margin: 16px 0;
+    padding: 16px;
+  }
+
+  .content {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .content span {
+    width: 100%;
+    padding: 0;
+  }
+
+  .content span h1 {
+    padding: 12px 0;
+    font-size: clamp(28px, 7vw, 36px);
+  }
+
+  .area-quem-somos img,
+  .area-missao img,
+  .area-visao img {
+    width: 100%;
+    max-width: 450px;
+  }
+}
+
+@media (min-width: 1400px) {
+  .content {
+    gap: 48px;
+  }
+
+  .content span h1 {
+    font-size: 48px;
+  }
+
+  .area-quem-somos img,
+  .area-missao img,
+  .area-visao img {
+    width: 520px;
+  }
+
+  .area-quem-somos,
+  .area-missao,
+  .area-visao {
+    margin: 28px 0;
+    padding: 24px;
+  }
+}

@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- PERSONALITY -->
+    <link rel="stylesheet" href="./CSS/volunteering.css" />
+    <!-- BOOTSTRAP -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+    <title>Ponte Solidária</title>
+  </head>
+  <body>
+    <div
+      class="modal fade"
+      id="exampleModalToggle"
+      aria-hidden="true"
+      aria-labelledby="exampleModalToggleLabel"
+      tabindex="-1"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h1 class="modal-title fs-5" id="exampleModalLabel"></h1>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body" id="area-modal"></div>
+          <div class="modal-footer">
+            <button
+              class="btn btn-primary"
+              data-bs-target="#exampleModalToggle2"
+              data-bs-toggle="modal"
+            >
+              Quero ser voluntário
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="modal fade"
+      id="exampleModalToggle2"
+      aria-hidden="true"
+      aria-labelledby="exampleModalToggleLabel2"
+      tabindex="-1"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h1 class="modal-title fs-5" id="exampleModalToggleLabel2">
+              Confirmação de voluntário!
+            </h1>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            Falta pouco! vamos lá, confirme e ajude alguém! Caso aceite receberá
+            um email informativo. Abra e siga as instruções.
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-danger"
+              data-bs-dismiss="modal"
+            >
+              Não
+            </button>
+            <button
+              type="button"
+              class="btn btn-primary"
+              data-bs-dismiss="modal"
+            >
+              Sim
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container-main">
+      <header class="area-header">
+        <div id="logo">
+          <img
+            src="./images/logo_01.png"
+            alt="logomarca ponte solidária"
+            title="logomarca ponte solidária"
+          />
+          <div id="title_logo">
+            <span id="title">Ponte</span> <span id="subtitle">Solidária</span>
+          </div>
+        </div>
+
+        <nav id="navigation">
+          <ul id="menu-list">
+            <li><a href="./index.html">Inicio</a></li>
+            <li><a href="./about.html">Quem Somos</a></li>
+            <li><a href="./projects.html">Projetos</a></li>
+            <li>
+              <a href="./volunteering.html" class="menu-link-volunteering"
+                >Voluntariado</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <div class="menu-hamburguer">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </header>
+
+      <div class="area-img">
+        <img
+          src="./images/wide_horizontal_clean_vector_illustration_banner.png"
+          alt="imagem de voluntariado"
+          id="img_voluntariado"
+        />
+      </div>
+
+      <main class="container">
+        <div class="area-title-info">
+          <h1>Oportunidades de voluntariado</h1>
+          <small>Confira algumas atividades que precisam de sua ajuda:</small>
+        </div>
+
+        <section class="area-card-project">
+          <div class="card-project">
+            <div class="area-img">
+              <img src="./images/Area_voluntario01.png" alt="Projeto Mãos" />
+            </div>
+
+            <div class="area-card">
+              <h3>Apoio Educacional</h3>
+              <p class="description">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Consectetur at itaque voluptas dolores doloremque aut labore
+                ipsa, tempora maiores iure ipsum illum, nisi nostrum quis autem.
+              </p>
+              <button
+                type="button"
+                id="btn-link"
+                data-bs-target="#exampleModalToggle"
+                data-bs-toggle="modal"
+              >
+                Quero Ajudar
+                <img src="./images/Arrow-button.png" alt="icone flecha" />
+              </button>
+            </div>
+          </div>
+
+          <div class="card-project">
+            <div class="area-img">
+              <img
+                src="./images/Area_voluntario02.png"
+                alt="Projeto AATAE"
+                id="AATAE"
+              />
+            </div>
+
+            <div class="area-card">
+              <h3>Apoio em Saúde</h3>
+              <p class="description">
+                O objetivo principal da AATAE é oferecer promoção gratuita da
+                saúde, prevenção ao câncer e suporte integral a pacientes
+                oncológicos e suas famílias, especialmente pessoas em situação
+                de vulnerabilidade.
+              </p>
+              <button
+                type="button"
+                id="btn-link"
+                data-bs-target="#exampleModalToggle"
+                data-bs-toggle="modal"
+              >
+                Quero Ajudar
+                <img src="./images/Arrow-button.png" alt="icone flecha" />
+              </button>
+            </div>
+          </div>
+
+          <div class="card-project">
+            <div class="area-img">
+              <img src="./images/Area_voluntario03.png" alt="Fundação Ilis" />
+            </div>
+
+            <div class="area-card">
+              <h3>Distribuição de Alimentos</h3>
+              <p class="description">
+                O ILIS - Instituto Lira de Inclusão Social é uma organização sem
+                fins lucrativos, fundada em 2011 para beneficiar crianças,
+                jovens e adultos com e sem deficiência física e intelectual.
+              </p>
+              <button
+                type="button"
+                id="btn-link"
+                data-bs-target="#exampleModalToggle"
+                data-bs-toggle="modal"
+              >
+                Quero Ajudar
+                <img src="./images/Arrow-button.png" alt="icone flecha" />
+              </button>
+            </div>
+          </div>
+
+          <div class="card-project">
+            <div class="area-img">
+              <img src="./images/Area_voluntario04.png" alt="Projeto APAE" />
+            </div>
+
+            <div class="area-card">
+              <h3>Atividades Sociais</h3>
+              <p class="description">
+                APAE (Associação de Pais e Amigos dos Excepcionais) é promover a
+                melhoria da qualidade de vida, a inclusão social e a defesa de
+                direitos das pessoas com deficiência.
+              </p>
+              <button
+                type="button"
+                id="btn-link"
+                data-bs-target="#exampleModalToggle"
+                data-bs-toggle="modal"
+              >
+                Quero Ajudar
+                <img src="./images/Arrow-button.png" alt="icone flecha" />
+              </button>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <footer>
+      <div class="area-footer">
+        <div class="area-footer-logo">
+          <img src="./images/logo_01.png" alt="logo" id="footer_logo" />
+          <p id="footer_image-title">Ponte Solidária</p>
+        </div>
+        <div class="area-social">
+          <img src="./images/whatsApp.png" alt="logo do whatsapp" />
+          <img src="./images/facebook.png" alt="logo do facebook" />
+          <img src="./images/instagram.png" alt="logo do instagram" />
+          <img src="./images/X.png" alt="logo do twitter" />
+        </div>
+        <p>© 2024 Ponte Solidária. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+
+    <script type="module" src="./JS/volunteering.js"></script>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+      integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.min.js"
+      integrity="sha384-89aa4glufciPv46aKltztWQEmk+Tu9W2RhzXr6VcnUUEub7F8+06RcL2RYLCOHUq"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
