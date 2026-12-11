@@ -64,6 +64,10 @@ export const renderizarCards = (areaCardProject) => {
       const pBadgeTitle = document.createElement("p");
       pBadgeTitle.textContent = badgeTitle;
 
+      const aDonation = document.createElement("a");
+      aDonation.href = "./contribution.html";
+      aDonation.textContent = "Faça sua doação";
+
       const h3Title = document.createElement("h3");
       h3Title.textContent = item.title;
 
@@ -97,7 +101,7 @@ export const renderizarCards = (areaCardProject) => {
       // Montando a estrutura interna do novo card
       divAreaImg.appendChild(imgAreaImage);
       spanBadge.append(imgBadge, pBadgeTitle);
-      divAreaBadge.appendChild(spanBadge);
+      divAreaBadge.append(spanBadge, aDonation);
       aLinkCard.appendChild(imageLink);
       buttonVolunteering.appendChild(imageHeart);
 
