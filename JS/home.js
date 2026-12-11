@@ -3,22 +3,60 @@ import { objectDefault } from "./ultils/homePage.js";
 
 const form = document.getElementById("formModal");
 const button = document.getElementById("btn_modal");
+const formError = document.getElementById("form-error");
 
-button.addEventListener("click", () => {
-  const data = new FormData(form);
+const readFileAsDataUrl = (file) =>
+  new Promise((resolve, reject) => {
+    const reader = new FileReader();
 
-  const arquivo = data.get("file");
-  const title = data.get("name_institution");
-  const titleBadge = data.get("tipo_do_assunto");
-  const descricao = data.get("description");
+    reader.addEventListener(
+      "load",
+      () => {
+        if (typeof reader.result !== "string") {
+          reject(new Error("Não foi possível ler a imagem selecionada."));
+          return;
+        }
 
-  const imagem = arquivo && arquivo.name ? `./images/${arquivo.name}` : "";
+        resolve(reader.result);
+      },
+      { once: true },
+    );
+    reader.addEventListener(
+      "error",
+      () => reject(reader.error ?? new Error("Não foi possível ler a imagem.")),
+      { once: true },
+    );
 
-  dados(imagem, titleBadge, title, descricao);
-  form.reset();
-  console.log(localStorage.getItem("info"));
+    reader.readAsDataURL(file);
+  });
 
-  location.href = "./projects.html";
+button.addEventListener("click", async (event) => {
+  event.preventDefault();
+  formError.hidden = true;
+  button.disabled = true;
+
+  try {
+    const data = new FormData(form);
+    const arquivo = data.get("file");
+    const title = data.get("name_institution");
+    const titleBadge = data.get("tipo_do_assunto");
+    const descricao = data.get("description");
+    const imagem =
+      arquivo instanceof File && arquivo.size > 0
+        ? await readFileAsDataUrl(arquivo)
+        : "";
+
+    dados(imagem, titleBadge, title, descricao);
+    form.reset();
+    location.href = "./projects.html";
+  } catch (error) {
+    console.error("Erro ao cadastrar a instituição:", error);
+    formError.textContent =
+      "Não foi possível carregar ou salvar a imagem. Verifique o arquivo e o espaço disponível no navegador e tente novamente.";
+    formError.hidden = false;
+  } finally {
+    button.disabled = false;
+  }
 });
 
 objectDefault();

@@ -382,6 +382,10 @@ small {
   .container .area-card-project {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
+  .area-badge {
+    display: flex;
+    flex-direction: column;
+  }
 }
 
 @media (min-width: 992px) and (max-width: 1120px) {

@@ -47,6 +47,9 @@ export const renderizarCards = (areaCardProject) => {
       const spanBadge = document.createElement("span");
       spanBadge.classList.add("area-card-project_badge");
 
+      const divAreaBadge = document.createElement("div");
+      divAreaBadge.classList.add("area-badge");
+
       const imgBadge = document.createElement("img");
       imgBadge.classList.add("instituto-maos");
       const badgeTitle = item.assunto ?? item.titleBadge ?? "";
@@ -57,6 +60,9 @@ export const renderizarCards = (areaCardProject) => {
       } else {
         imgBadge.hidden = true;
       }
+
+      const pBadgeTitle = document.createElement("p");
+      pBadgeTitle.textContent = badgeTitle;
 
       const h3Title = document.createElement("h3");
       h3Title.textContent = item.title;
@@ -90,13 +96,14 @@ export const renderizarCards = (areaCardProject) => {
 
       // Montando a estrutura interna do novo card
       divAreaImg.appendChild(imgAreaImage);
-      spanBadge.append(imgBadge, document.createTextNode(badgeTitle));
+      spanBadge.append(imgBadge, pBadgeTitle);
+      divAreaBadge.appendChild(spanBadge);
       aLinkCard.appendChild(imageLink);
       buttonVolunteering.appendChild(imageHeart);
 
       divAreaButton.append(aLinkCard, buttonVolunteering);
       divAreaContentCard.append(
-        spanBadge,
+        divAreaBadge,
         h3Title,
         pDescription,
         divAreaButton,
