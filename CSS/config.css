@@ -23,7 +23,6 @@
   display: flex;
   flex-direction: column;
   min-height: 100lvh;
-  font-size: 18px;
   font-family: "montserrat-regular";
 }
 
@@ -52,11 +51,7 @@
     margin-left: 28px;
   }
 
-  .area-header #navigation #menu-list li a,
-  .area-header #navigation #menu-list li .menu-link-home,
-  .area-header #navigation #menu-list li .menu-link-project,
-  .area-header #navigation #menu-list li .menu-link-about,
-  .area-header #navigation #menu-list li .menu-link-volunteering {
-    font-size: 18px;
+  .area-header #navigation #menu-list li a {
+    font-size: 17px;
   }
 }
