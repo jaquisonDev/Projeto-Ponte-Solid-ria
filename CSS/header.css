@@ -10,6 +10,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
+  align-self: start;
   padding: 20px;
 }
 
@@ -32,7 +33,7 @@
 }
 
 .area-header #logo #title,
-#subtitle {
+.area-header #logo #subtitle {
   color: #001c57;
   font-weight: bold;
   font-size: 22px;
@@ -50,6 +51,8 @@
 
 .area-header #navigation #menu-list {
   display: flex;
+  align-items: center;
+  padding: 10px;
   list-style: none;
 }
 
@@ -59,22 +62,19 @@
 }
 
 .area-header #navigation #menu-list li a {
+  white-space: nowrap;
   text-decoration: none;
   font-weight: bold;
   color: #001c57;
   font-family: "montserrat-regular", sans-serif;
-  font-size: 17px;
+  border-bottom: 3px solid transparent;
 }
 
 .area-header #navigation #menu-list li .menu-link-home,
 .area-header #navigation #menu-list li .menu-link-project,
 .area-header #navigation #menu-list li .menu-link-about,
 .area-header #navigation #menu-list li .menu-link-volunteering {
-  text-decoration: none;
-  font-weight: bold;
-  color: #001c57;
-  font-family: "montserrat-regular", sans-serif;
-  border-bottom: 3px solid #0093a0;
+  border-color: #0093a0;
 }
 
 .area-header #navigation #menu-list li a:hover {
@@ -93,70 +93,6 @@
   background-color: #001c57;
   margin: 1.5px 0;
   border-radius: 5px;
-}
-
-.area-header .area-cta {
-  display: flex;
-  align-items: center;
-}
-
-.area-header .area-cta img {
-  width: 20px;
-  height: auto;
-  margin-right: 10px;
-}
-
-.area-header #btn-cta {
-  background-color: #0093a0;
-  border-radius: 999px;
-  padding: 5px 10px;
-  text-decoration: none;
-  font-weight: bold;
-  color: #ffffff;
-  display: flex;
-  align-items: center;
-  cursor: pointer;
-  animation: image-pulse-link 1.8s ease-in-out infinite;
-}
-
-.area-header #btn-cta a {
-  text-decoration: none;
-  font-weight: bold;
-  color: #ffffff;
-}
-
-.area-header #btn-cta:hover {
-  background-color: #007782;
-  transition: background-color 0.3s ease;
-}
-
-@keyframes cta-pulse {
-  0%,
-  100% {
-    transform: scale(1);
-  }
-  50% {
-    transform: scale(1.05);
-  }
-}
-
-@keyframes image-pulse-link {
-  0%,
-  100% {
-    transform: scale(1);
-    background-color: #0093a0;
-  }
-  50% {
-    transform: scale(1.05);
-    background-color: #007782;
-  }
-}
-
-.area-cta #btn-cta img {
-  width: 20px;
-  height: auto;
-  margin-right: 10px;
-  animation: image-pulse-transparent 1.8s ease-in-out infinite;
 }
 
 @media (max-width: 1024px) {
