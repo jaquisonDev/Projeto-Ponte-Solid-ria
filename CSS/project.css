@@ -2,6 +2,13 @@
 @import "header.css";
 @import "footer.css";
 
+
+#body-modal #form label, 
+#body-modal #form input,
+#body-modal #form button {
+  margin-bottom: 10px;
+}
+
 .area-badge {
   display: flex;
   align-items: center;
