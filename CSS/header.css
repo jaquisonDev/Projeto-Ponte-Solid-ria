@@ -55,7 +55,8 @@
   list-style: none;
 }
 
-.area-header #navigation #menu-list li {
+.area-header #navigation #menu-list li,
+.menu-mobile #list-menu-mobile li {
   margin-left: 20px;
   font-weight: bold;
 }
@@ -163,12 +164,39 @@
     display: flex;
   }
 
-  .menu-mobile {
-    display: flex;
-  }
-
-  .menu-mobile ul {
+  .menu-mobile #list-menu-mobile {
     list-style: none;
     display: none;
+    position: absolute;
+    top: 50px;
+    right: 10px;
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 6px;
+    box-shadow: 0px 0px 6px rgba(0, 0, 0, 0.6);
+  }
+
+  .menu-mobile #list-menu-mobile li {
+    padding: 5px 0px;
+  }
+
+  .menu-mobile #list-menu-mobile li .menu-link-mobile-home,
+  .menu-mobile #list-menu-mobile li .menu-link-mobile-project,
+  .menu-mobile #list-menu-mobile li .menu-link-mobile-about,
+  .menu-mobile #list-menu-mobile li .menu-link-mobile-volunteering {
+    border-color: #0093a0;
+  }
+
+  .menu-mobile #list-menu-mobile li a  {
+    white-space: nowrap;
+    text-decoration: none;
+    font-weight: bold;
+    color: #001c57;
+    font-family: "montserrat-regular", sans-serif;
+    border-bottom: 3px solid transparent;
+  }
+
+  .menu-mobile #list-menu-mobile li a:hover  {
+    color: #0036c7;
   }
 }
