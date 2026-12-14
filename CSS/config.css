@@ -1,3 +1,11 @@
+:root {
+  --color-background: #121212;
+  --color-text: #E0E0E0;
+  --color-primary: #001c57;
+  --card-color: #1A1D24;
+}
+
+
 * {
   padding: 0;
   margin: 0;
