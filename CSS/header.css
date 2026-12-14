@@ -10,7 +10,6 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  align-self: start;
   padding: 20px;
 }
 
@@ -137,6 +136,12 @@
 }
 
 @media (max-width: 690px) {
+  .area-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
   .area-header #logo img {
     width: 56px;
   }
@@ -156,5 +161,14 @@
 
   .menu-hamburguer {
     display: flex;
+  }
+
+  .menu-mobile {
+    display: flex;
+  }
+
+  .menu-mobile ul {
+    list-style: none;
+    display: none;
   }
 }
