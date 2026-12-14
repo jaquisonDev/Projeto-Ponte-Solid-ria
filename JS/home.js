@@ -4,8 +4,6 @@ import { objectDefault } from "./ultils/homePage.js";
 const form = document.getElementById("formModal");
 const button = document.getElementById("btn_modal");
 const formError = document.getElementById("form-error");
-const menuHamburguer = document.querySelector(".menu-hamburguer");
-const listMenuMobile = document.getElementById("list-menu-mobile");
 
 const readFileAsDataUrl = (file) =>
   new Promise((resolve, reject) => {
@@ -59,11 +57,6 @@ button.addEventListener("click", async (event) => {
   } finally {
     button.disabled = false;
   }
-});
-
-menuHamburguer.addEventListener("click", () => {
-  // alert("Você clicou no menu hamburguer");
-  listMenuMobile.style.display = "block";
 });
 
 objectDefault();
