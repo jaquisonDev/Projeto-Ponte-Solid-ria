@@ -8,14 +8,18 @@ export const processingData = (btnContribution, form) => {
     const institutionSelected = datas.get("opcao-instituto");
     const valueDonation = datas.get("valor-contribuicao");
 
-    const donationInfo = {
-      name,
-      dataNasc,
-      typeOptionsDonations,
-      institutionSelected,
-      valueDonation,
-    };
+    const donationInfo = [
+      {
+        name,
+        dataNasc,
+        typeOptionsDonations,
+        institutionSelected,
+        valueDonation,
+      },
+    ];
 
-    console.log(donationInfo);
+    localStorage.setItem("info-donation", donationInfo);
   });
 };
+
+export const renderDonorInformation = (areaBodyModal) => {};

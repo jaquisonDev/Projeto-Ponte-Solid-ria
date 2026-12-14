@@ -15,6 +15,44 @@
     <title>Ponte Sólidaria - Contribuição</title>
   </head>
   <body class="body">
+      <div
+      class="modal fade"
+      id="exampleModal"
+      tabindex="-1"
+      aria-labelledby="exampleModalLabel"
+      aria-hidden="false"
+    >
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header header-modal-recibo">
+            <img src="./images/logo_01.png" alt="Logo ponte solidária">
+            <h1 class="modal-title fs-2" id="exampleModalLabel">
+              Recibo
+            </h1>
+          </div>
+
+          <div class="modal-body" id="body-modal"></div>
+
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Fechar
+            </button>
+            <button
+              type="button"
+              class="btn btn-primary"
+              id="btn_modal"
+            >
+              download
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
     <div class="container-main">
       <header class="area-header">
         <div id="logo">
@@ -135,6 +173,8 @@
                 class="btn w-100 mt-3 text-white fw-bold"
                 style="background-color: #0093a0"
                 id="btn-contribution"
+                data-bs-toggle="modal" 
+                data-bs-target="#exampleModal"
               >
                 Doar
               </button>
