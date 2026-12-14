@@ -18,7 +18,7 @@ export const processingData = (btnContribution, form) => {
       },
     ];
 
-    localStorage.setItem("info-donation", donationInfo);
+    localStorage.setItem("info-donation", JSON.stringify(donationInfo));
   });
 };
 

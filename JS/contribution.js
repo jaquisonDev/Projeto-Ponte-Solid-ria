@@ -21,17 +21,30 @@ if (arrayOpt && Array.isArray(arrayOpt)) {
   });
 }
 
-const divNameDonor = document.createElement("div");
-const divDataNasc = document.createElement("div");
-const typeContribution = document.createElement("div");
-const institutionSelected = document.createElement("div");
-const valueDonation = document.createElement("div");
-
 const infos = localStorage.getItem("info-donation");
-const datas = JSON.parse(infos);
+const data = JSON.parse(infos);
+console.log(data);
 
-console.log(datas);
+data.map((infos) => {
+  const divNameDonor = document.createElement("div");
+  const divDataNasc = document.createElement("div");
+  const typeContribution = document.createElement("div");
+  const institutionSelected = document.createElement("div");
+  const valueDonation = document.createElement("div");
 
-// divNameDonor.innerHTML = `<strong>${}</strong>`;
+  divNameDonor.innerHTML = `Nome do doador: <strong>${infos.name}</strong>`;
+  divDataNasc.innerHTML = `Data de Nasc.: <strong>${infos.dataNasc}</strong>`;
+  typeContribution.innerHTML = `Tipo pagamento: <strong>${infos.typeOptionsDonations}</strong>`;
+  institutionSelected.innerHTML = `Instituição Selecionada: <strong>${infos.institutionSelected}</strong>`;
+  valueDonation.innerHTML = `Valor da doação R$: <strong>${infos.valueDonation}</strong>`;
+
+  areaBodyModal.append(
+    divNameDonor,
+    divDataNasc,
+    typeContribution,
+    institutionSelected,
+    valueDonation,
+  );
+});
 
 renderDonorInformation(areaBodyModal);
