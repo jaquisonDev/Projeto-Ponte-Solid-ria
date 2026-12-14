@@ -2,7 +2,8 @@ const menuHamburguer = document.querySelector(".menu-hamburguer");
 const listMenuMobile = document.getElementById("list-menu-mobile");
 
 if (menuHamburguer && listMenuMobile) {
-  menuHamburguer.setAttribute("role", "button");
+  const menuMobile = menuHamburguer.closest(".menu-mobile");
+
   menuHamburguer.setAttribute("tabindex", "0");
   menuHamburguer.setAttribute("aria-expanded", "false");
   menuHamburguer.setAttribute("aria-controls", "list-menu-mobile");
@@ -15,10 +16,15 @@ if (menuHamburguer && listMenuMobile) {
   };
 
   menuHamburguer.addEventListener("click", toggleMenu);
-  menuHamburguer.addEventListener("keydown", (event) => {
-    if (event.key === "Enter" || event.key === " ") {
-      event.preventDefault();
-      toggleMenu();
+
+  document.addEventListener("click", (event) => {
+    if (
+      listMenuMobile.style.display === "block" &&
+      menuMobile &&
+      !menuMobile.contains(event.target)
+    ) {
+      listMenuMobile.style.display = "none";
+      menuHamburguer.setAttribute("aria-expanded", "false");
     }
   });
 }
