@@ -135,7 +135,7 @@
   }
 }
 
-@media (min-width: 300px) and (max-width: 690px) {
+@media (min-width: 280px) and (max-width: 690px) {
   .area-header {
     display: flex;
     align-items: center;
