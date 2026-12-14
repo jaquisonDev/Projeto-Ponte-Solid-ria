@@ -10,7 +10,6 @@
 }
 
 .area-icon-btn {
-  background-color: #e8ebf0;
   padding: 4px;
   border-radius: 50px;
   cursor: pointer;
@@ -19,6 +18,7 @@
 .area-icon-btn img {
   width: 25px;
   height: auto;
+  margin: 0 10px;
 }
 
 .area-content {
