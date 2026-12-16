@@ -75,14 +75,21 @@ export const renderizarCards = (areaCardProject) => {
       pDescription.classList.add("description-card");
       pDescription.textContent = item.descricao ?? "";
 
-      const aLinkCard = document.createElement("a");
-      aLinkCard.classList.add("btn-link");
-      aLinkCard.textContent = "Projeto ";
-      aLinkCard.href = item.arquivo || "#";
+      const projectLink =
+        typeof item.link === "string" ? item.link.trim() : "";
+      const aLinkCard = projectLink ? document.createElement("a") : null;
+      if (aLinkCard) {
+        aLinkCard.classList.add("btn-link");
+        aLinkCard.textContent = "Projeto";
+        aLinkCard.href = projectLink;
+        aLinkCard.target = "_blank";
+        aLinkCard.rel = "noopener noreferrer";
+      }
 
       const imageLink = document.createElement("img");
       imageLink.classList.add("image-link");
       imageLink.src = "./images/Arrow-button.png";
+      imageLink.alt = "";
 
       const divAreaButton = document.createElement("div");
       divAreaButton.classList.add("area-button");
@@ -102,10 +109,15 @@ export const renderizarCards = (areaCardProject) => {
       divAreaImg.appendChild(imgAreaImage);
       spanBadge.append(imgBadge, pBadgeTitle);
       divAreaBadge.append(spanBadge, aDonation);
-      aLinkCard.appendChild(imageLink);
+      if (aLinkCard) {
+        aLinkCard.appendChild(imageLink);
+      }
       buttonVolunteering.appendChild(imageHeart);
 
-      divAreaButton.append(aLinkCard, buttonVolunteering);
+      if (aLinkCard) {
+        divAreaButton.appendChild(aLinkCard);
+      }
+      divAreaButton.appendChild(buttonVolunteering);
       divAreaContentCard.append(
         divAreaBadge,
         h3Title,

@@ -51,7 +51,7 @@ export const getProjects = () => {
 
 // ----------------Logica da pagina de cadastro de projetos no local storage de forma dinamica-------------------
 
-export const dados = (imagem, titleBadge, title, descricao) => {
+export const dados = (imagem, titleBadge, title, descricao, link) => {
   let id = Date.now();
   const institution = {
     id,
@@ -59,6 +59,7 @@ export const dados = (imagem, titleBadge, title, descricao) => {
     titleBadge,
     title,
     descricao,
+    link,
   };
 
   const dadosSalvosRecuperados = lerDados();

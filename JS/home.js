@@ -35,6 +35,8 @@ const readFileAsDataUrl = (file) =>
 
 button.addEventListener("click", async (event) => {
   event.preventDefault();
+  if (!form.reportValidity()) return;
+
   formError.hidden = true;
   button.disabled = true;
 
@@ -44,12 +46,30 @@ button.addEventListener("click", async (event) => {
     const title = data.get("name_institution");
     const titleBadge = data.get("tipo_do_assunto");
     const descricao = data.get("description");
+    const rawInstitutionLink = String(data.get("institution_link") || "").trim();
+    let institutionLink = "";
+
+    if (rawInstitutionLink) {
+      try {
+        const parsedLink = new URL(rawInstitutionLink);
+        if (!["http:", "https:"].includes(parsedLink.protocol)) {
+          throw new TypeError("O link precisa usar HTTP ou HTTPS.");
+        }
+        institutionLink = parsedLink.href;
+      } catch {
+        formError.textContent =
+          "Informe um link válido começando com http:// ou https://.";
+        formError.hidden = false;
+        return;
+      }
+    }
+
     const imagem =
       arquivo instanceof File && arquivo.size > 0
         ? await readFileAsDataUrl(arquivo)
         : "";
 
-    dados(imagem, titleBadge, title, descricao);
+    dados(imagem, titleBadge, title, descricao, institutionLink);
     form.reset();
     location.href = "./projects.html";
   } catch (error) {
