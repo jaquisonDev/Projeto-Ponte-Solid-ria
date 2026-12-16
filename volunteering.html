@@ -13,6 +13,12 @@
       crossorigin="anonymous"
     />
     <title>Ponte Solidária</title>
+
+    <script>
+      if (!sessionStorage.getItem("logged")) {
+        location.replace("index.html");
+      }
+    </script>
   </head>
   <body>
     <div
@@ -70,7 +76,12 @@
           <div class="modal-body" id="body-modal">
             <form action="" id="form">
               <label for="email">Email:</label>
-              <input type="email" name="email" class="form-control" id="email">
+              <input
+                type="email"
+                name="email"
+                class="form-control"
+                id="email"
+              />
             </form>
             Falta pouco! vamos lá, confirme e ajude alguém! Caso aceite receberá
             um email informativo. Abra e siga as instruções.
@@ -110,11 +121,13 @@
 
         <nav id="navigation">
           <ul id="menu-list">
-            <li><a href="./index.html">Inicio</a></li>
+            <li><a href="./home.html">Inicio</a></li>
             <li><a href="./about.html">Quem Somos</a></li>
             <li><a href="./projects.html">Projetos</a></li>
             <li>
-              <a href="./volunteering.html" class="menu-link-volunteering">Voluntariado</a>
+              <a href="./volunteering.html" class="menu-link-volunteering"
+                >Voluntariado</a
+              >
             </li>
           </ul>
         </nav>
@@ -137,7 +150,11 @@
               <a href="./projects.html">Projetos</a>
             </li>
             <li>
-              <a href="./volunteering.html" class="menu-link-mobile-volunteering">Voluntariado</a>
+              <a
+                href="./volunteering.html"
+                class="menu-link-mobile-volunteering"
+                >Voluntariado</a
+              >
             </li>
           </ul>
         </div>

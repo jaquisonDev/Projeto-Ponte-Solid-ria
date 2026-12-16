@@ -1,9 +1,12 @@
 import { dados } from "./ultils/homePage.js";
 import { objectDefault } from "./ultils/homePage.js";
+import { userLoggedName } from "./ultils/homePage.js";
 
 const form = document.getElementById("formModal");
 const button = document.getElementById("btn_modal");
 const formError = document.getElementById("form-error");
+const nameUserLogged = document.getElementById("nameUserLogged");
+const btnLogout = document.getElementById("logout");
 
 const readFileAsDataUrl = (file) =>
   new Promise((resolve, reject) => {
@@ -58,5 +61,12 @@ button.addEventListener("click", async (event) => {
     button.disabled = false;
   }
 });
+
+btnLogout.addEventListener("click", () => {
+  sessionStorage.removeItem("userActive");
+  location.href = "./index.html";
+});
+
+userLoggedName(nameUserLogged);
 
 objectDefault();

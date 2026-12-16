@@ -12,6 +12,12 @@
       crossorigin="anonymous"
     />
     <title>Ponte Solidária</title>
+
+    <script>
+      if (!sessionStorage.getItem("logged")) {
+        location.replace("index.html");
+      }
+    </script>
   </head>
   <body class="body">
     <div
@@ -111,7 +117,7 @@
 
         <nav id="navigation">
           <ul id="menu-list">
-            <li><a href="./index.html">Inicio</a></li>
+            <li><a href="./home.html">Inicio</a></li>
             <li><a href="./about.html">Quem Somos</a></li>
             <li>
               <a href="./projects.html" class="menu-link-project">Projetos</a>

@@ -12,10 +12,15 @@
       integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
       crossorigin="anonymous"
     />
+    <script>
+      if (!sessionStorage.getItem("logged")) {
+        location.replace("index.html");
+      }
+    </script>
     <title>Ponte Sólidaria - Contribuição</title>
   </head>
   <body class="body">
-      <div
+    <div
       class="modal fade"
       id="exampleModal"
       tabindex="-1"
@@ -25,10 +30,8 @@
       <div class="modal-dialog">
         <div class="modal-content">
           <div class="modal-header header-modal-recibo">
-            <img src="./images/logo_01.png" alt="Logo ponte solidária">
-            <h1 class="modal-title fs-2" id="exampleModalLabel">
-              Recibo
-            </h1>
+            <img src="./images/logo_01.png" alt="Logo ponte solidária" />
+            <h1 class="modal-title fs-2" id="exampleModalLabel">Recibo</h1>
           </div>
 
           <div class="modal-body" id="body-modal"></div>
@@ -41,11 +44,7 @@
             >
               Fechar
             </button>
-            <button
-              type="button"
-              class="btn btn-primary"
-              id="btn_modal"
-            >
+            <button type="button" class="btn btn-primary" id="btn_modal">
               download
             </button>
           </div>
@@ -68,12 +67,9 @@
 
         <div class="area-icon-btn">
           <a href="./projects.html">
-            <img
-              src="./images/back.svg"
-              alt="Icone para voltar a tela"
-            />
+            <img src="./images/back.svg" alt="Icone para voltar a tela" />
           </a>
-          <a href="./index.html">
+          <a href="./home.html">
             <img
               src="./images/icons8-casa-48.png"
               alt="Icone para voltar a tela"
@@ -173,7 +169,7 @@
                 class="btn w-100 mt-3 text-white fw-bold"
                 style="background-color: #0093a0"
                 id="btn-contribution"
-                data-bs-toggle="modal" 
+                data-bs-toggle="modal"
                 data-bs-target="#exampleModal"
               >
                 Doar

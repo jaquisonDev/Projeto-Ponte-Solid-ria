@@ -18,6 +18,13 @@
   }
 }
 
+.area-logout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
 .body > .container-main,
 .body > .container-main > main.container-main {
   min-height: auto;
@@ -284,7 +291,6 @@
   .area-cards {
     gap: 32px;
   }
-
 }
 
 @media (max-width: 1000px) {

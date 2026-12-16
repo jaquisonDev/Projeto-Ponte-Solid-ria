@@ -84,3 +84,15 @@ export const lerDados = () => {
     return [];
   }
 };
+
+export const userLoggedName = (nameUserLogged) => {
+  const user = JSON.parse(sessionStorage.getItem("userActive"));
+
+  console.log(user);
+
+  if (user) {
+    nameUserLogged.innerHTML = user.user;
+  } else {
+    nameUserLogged.innerHTML = "";
+  }
+};
