@@ -150,7 +150,7 @@
         </div>
         
         <div class="area-logout">
-          <div class="d-flex align-items-center">
+          <div class="d-flex align-items-center desktop-account">
             <span id="nameUserLogged"></span>
             <img
               src="./images/account_circle_30dp_0036C7_FILL0_wght400_GRAD0_opsz24.svg"
@@ -158,12 +158,30 @@
               id="imgClick"
             />
           </div>
-          <div class="area-btn-signout">
+          <div class="area-btn-signout desktop-account">
             <button class="btn btn-dark-outline btn-sm" id="logout">
               logout
             </button>
           </div>
         </div>
+        <details class="account-menu" id="account-menu">
+          <summary
+            class="account-menu-toggle"
+            aria-label="Menu da conta"
+            aria-controls="account-menu-panel"
+          >
+            <img
+              src="./images/account_circle_30dp_0036C7_FILL0_wght400_GRAD0_opsz24.svg"
+              alt=""
+            />
+          </summary>
+          <div class="account-menu-panel" id="account-menu-panel">
+            <span id="nameUserLoggedMobile"></span>
+            <button class="btn btn-dark-outline btn-sm" id="logout-mobile">
+              logout
+            </button>
+          </div>
+        </details>
       </header>
 
       <main class="container">

@@ -4,3 +4,74 @@
   justify-content: center;
   gap: 10px;
 }
+
+.account-menu {
+  position: relative;
+  display: none;
+}
+
+.account-menu-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  list-style: none;
+  cursor: pointer;
+}
+
+.account-menu-toggle::-webkit-details-marker {
+  display: none;
+}
+
+.account-menu-toggle::marker {
+  content: "";
+}
+
+.account-menu-toggle img {
+  display: block;
+  width: 32px;
+  height: 32px;
+}
+
+.account-menu-panel {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  .area-header > .area-logout {
+    display: none !important;
+  }
+
+  .area-header > .account-menu {
+    display: block;
+  }
+
+  .account-menu-panel {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    z-index: 20;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    width: min(240px, calc(100vw - 48px));
+    padding: 12px;
+    background: #fff;
+    border: 1px solid rgba(0, 28, 87, 0.15);
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+  }
+
+  .account-menu[open] .account-menu-panel {
+    display: flex;
+  }
+
+  .account-menu-panel #nameUserLoggedMobile {
+    overflow-wrap: anywhere;
+  }
+
+  .account-menu-panel #logout-mobile {
+    width: 100%;
+  }
+}

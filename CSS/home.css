@@ -3,38 +3,6 @@
 @import "footer.css";
 @import "logout.css";
 
-.account-menu {
-  position: relative;
-  display: none;
-}
-
-.account-menu-toggle {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0;
-  list-style: none;
-  cursor: pointer;
-}
-
-.account-menu-toggle::-webkit-details-marker {
-  display: none;
-}
-
-.account-menu-toggle::marker {
-  content: "";
-}
-
-.account-menu-toggle img {
-  display: block;
-  width: 32px;
-  height: 32px;
-}
-
-.account-menu-panel {
-  display: none;
-}
-
 .body > .container-main,
 .body > .container-main > main.container-main {
   min-height: auto;
@@ -245,97 +213,6 @@
   #modal dialog {
     width: 60%;
     height: 200px;
-  }
-}
-
-@media (max-width: 1024px) {
-  .area-header > .area-logout {
-    display: none !important;
-  }
-
-  .area-header > .account-menu {
-    display: block;
-  }
-
-  .account-menu-panel {
-    position: absolute;
-    top: calc(100% + 8px);
-    right: 0;
-    z-index: 20;
-    width: min(240px, calc(100vw - 48px));
-    padding: 12px;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 12px;
-    background: #fff;
-    border: 1px solid rgba(0, 28, 87, 0.15);
-    border-radius: 10px;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
-  }
-
-  .account-menu[open] .account-menu-panel {
-    display: flex;
-  }
-
-  .account-menu-panel #nameUserLoggedMobile {
-    overflow-wrap: anywhere;
-  }
-
-  .account-menu-panel .area-btn-logout,
-  .account-menu-panel #logout {
-    width: 100%;
-  }
-}
-
-@media (max-width: 400px) {
-  .body > .container-main {
-    width: 100%;
-    min-width: 0;
-    margin-inline: 0;
-  }
-
-  .area-header {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
-    gap: 12px;
-    padding: 12px;
-    width: 100%;
-    min-width: 0;
-  }
-
-  .area-header #logo {
-    grid-column: 1 / -1;
-    justify-self: center;
-  }
-
-  .area-header #logo img {
-    width: clamp(40px, 12vw, 48px);
-  }
-
-  .area-header #logo #title,
-  .area-header #logo #subtitle {
-    font-size: clamp(16px, 4.5vw, 18px);
-  }
-
-  .area-header .menu-mobile {
-    grid-column: 1;
-    justify-self: start;
-  }
-
-  .area-header > .account-menu {
-    grid-column: 3;
-    justify-self: end;
-  }
-}
-
-@media (max-width: 220px) {
-  .area-header #logo img {
-    width: 36px;
-  }
-
-  .area-header #logo #title,
-  .area-header #logo #subtitle {
-    font-size: 15px;
   }
 }
 

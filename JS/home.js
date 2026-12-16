@@ -6,14 +6,7 @@ const form = document.getElementById("formModal");
 const button = document.getElementById("btn_modal");
 const formError = document.getElementById("form-error");
 const nameUserLogged = document.getElementById("nameUserLogged");
-const nameUserLoggedMobile = document.getElementById("nameUserLoggedMobile");
 const btnLogout = document.getElementById("logout");
-const btnLogoutMobile = document.getElementById("logout-mobile");
-const accountMenu = document.getElementById("account-menu");
-const accountMenuToggle = accountMenu
-  ? accountMenu.querySelector("summary")
-  : null;
-const accountMenuMedia = window.matchMedia("(max-width: 1024px)");
 
 const readFileAsDataUrl = (file) =>
   new Promise((resolve, reject) => {
@@ -75,47 +68,7 @@ const logout = () => {
 };
 
 btnLogout.addEventListener("click", logout);
-btnLogoutMobile.addEventListener("click", logout);
-
-if (accountMenu && accountMenuToggle) {
-  const updateAccountMenuState = () => {
-    accountMenuToggle.setAttribute(
-      "aria-expanded",
-      String(accountMenu.open),
-    );
-  };
-
-  const syncAccountMenu = () => {
-    accountMenu.open = !accountMenuMedia.matches;
-    updateAccountMenuState();
-  };
-
-  accountMenu.addEventListener("toggle", updateAccountMenuState);
-  accountMenu.addEventListener("click", (event) => {
-    if (!accountMenuMedia.matches && event.target.closest("summary")) {
-      event.preventDefault();
-    }
-  });
-  document.addEventListener("click", (event) => {
-    if (
-      accountMenuMedia.matches &&
-      accountMenu.open &&
-      !accountMenu.contains(event.target)
-    ) {
-      accountMenu.open = false;
-    }
-  });
-  document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape" && accountMenuMedia.matches && accountMenu.open) {
-      accountMenu.open = false;
-      accountMenuToggle.focus();
-    }
-  });
-  accountMenuMedia.addEventListener("change", syncAccountMenu);
-  syncAccountMenu();
-}
 
 userLoggedName(nameUserLogged);
-userLoggedName(nameUserLoggedMobile);
 
 objectDefault();

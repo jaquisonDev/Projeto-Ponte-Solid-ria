@@ -243,6 +243,58 @@
   }
 }
 
+@media (max-width: 400px) {
+  .container-main {
+    width: 100%;
+    min-width: 0;
+    margin-inline: 0;
+  }
+
+  .area-header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    gap: 12px;
+    padding: 12px;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .area-header #logo {
+    grid-column: 1 / -1;
+    justify-self: center;
+  }
+
+  .area-header #logo img {
+    width: clamp(40px, 12vw, 48px);
+  }
+
+  .area-header #logo #title,
+  .area-header #logo #subtitle {
+    font-size: clamp(16px, 4.5vw, 18px);
+  }
+
+  .area-header .menu-mobile {
+    grid-column: 1;
+    justify-self: start;
+  }
+
+  .area-header > .account-menu {
+    grid-column: 3;
+    justify-self: end;
+  }
+}
+
+@media (max-width: 220px) {
+  .area-header #logo img {
+    width: 36px;
+  }
+
+  .area-header #logo #title,
+  .area-header #logo #subtitle {
+    font-size: 15px;
+  }
+}
+
 @media (min-width: 300px) and (max-width: 401px) {
   .menu-mobile #list-menu-mobile {
     list-style: none;

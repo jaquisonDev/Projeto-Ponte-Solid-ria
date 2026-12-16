@@ -87,12 +87,22 @@ export const lerDados = () => {
 
 export const userLoggedName = (nameUserLogged) => {
   const user = JSON.parse(sessionStorage.getItem("userActive"));
+  const loggedName = user?.user?.trim() || "";
+  const nameElements = [
+    nameUserLogged,
+    document.getElementById("nameUserLoggedMobile"),
+  ];
 
   console.log(user);
 
-  if (user) {
-    nameUserLogged.innerHTML = `<strong>${user.user.trim()}</strong>`;
-  } else {
-    nameUserLogged.textContent = "";
-  }
+  nameElements.forEach((element) => {
+    if (!element) return;
+
+    element.replaceChildren();
+    if (!loggedName) return;
+
+    const strong = document.createElement("strong");
+    strong.textContent = loggedName;
+    element.append(strong);
+  });
 };
