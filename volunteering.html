@@ -15,12 +15,12 @@
     <title>Ponte Solidária</title>
 
     <script>
-      if (!sessionStorage.getItem("logged")) {
+      if (!sessionStorage.getItem("userActive")) {
         location.replace("index.html");
       }
     </script>
   </head>
-  <body>
+  <body class="body">
     <div
       class="modal fade"
       id="exampleModalToggle"
@@ -157,6 +157,22 @@
               >
             </li>
           </ul>
+        </div>
+
+        <div class="area-logout">
+          <div class="d-flex align-items-center">
+            <span id="nameUserLogged"></span>
+            <img
+              src="./images/account_circle_30dp_0036C7_FILL0_wght400_GRAD0_opsz24.svg"
+              alt="Imagem do usuario logado"
+              id="imgClick"
+            />
+          </div>
+          <div class="area-btn-signout">
+            <button class="btn btn-dark-outline btn-sm" id="logout">
+              logout
+            </button>
+          </div>
         </div>
       </header>
 

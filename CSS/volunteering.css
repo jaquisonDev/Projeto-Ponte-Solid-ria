@@ -1,6 +1,7 @@
 @import "config.css";
 @import "header.css";
 @import "footer.css";
+@import "logout.css";
 
 
 #body-modal #form label, 

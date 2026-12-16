@@ -1,7 +1,7 @@
 @import "config.css";
 @import "header.css";
 @import "footer.css";
-@import "input.css";
+@import "logout.css";
 
 @media (min-width: 1025px) and (max-width: 1200px) {
   .body > .container-main {
@@ -16,13 +16,6 @@
     width: calc(100% - 48px);
     margin-inline: auto;
   }
-}
-
-.area-logout {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
 }
 
 .body > .container-main,

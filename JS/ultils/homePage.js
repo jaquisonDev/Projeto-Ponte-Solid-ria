@@ -91,8 +91,8 @@ export const userLoggedName = (nameUserLogged) => {
   console.log(user);
 
   if (user) {
-    nameUserLogged.innerHTML = user.user;
+    nameUserLogged.innerHTML = `<strong>${user.user.trim()}</strong>`;
   } else {
-    nameUserLogged.innerHTML = "";
+    nameUserLogged.textContent = "";
   }
 };

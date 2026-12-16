@@ -16,7 +16,7 @@
     <title>Ponte Solidária</title>
 
     <script>
-      if (!sessionStorage.getItem("logged")) {
+      if (!sessionStorage.getItem("userActive")) {
         location.replace("index.html");
       }
     </script>
@@ -166,7 +166,7 @@
               id="imgClick"
             />
           </div>
-          <div class="area-btn-signout">
+          <div class="area-btn-logout">
             <button class="btn btn-dark-outline btn-sm" id="logout">
               logout
             </button>

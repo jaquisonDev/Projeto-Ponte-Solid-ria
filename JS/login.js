@@ -59,6 +59,13 @@ btnLogar.addEventListener("click", () => {
 
   console.log(userFound);
 
+  const existsUserName = userFound.find((info) => {
+    if (userOrEmail === info.user) true;
+    else false;
+  });
+
+  console.log(existsUserName);
+
   if (userFound) {
     sessionStorage.setItem("userActive", JSON.stringify(userFound));
     location.href = "home.html";

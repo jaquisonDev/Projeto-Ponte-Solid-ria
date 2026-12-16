@@ -1,5 +1,5 @@
 import { renderizarCards } from "./ultils/projectPage.js";
-import { objectDefault } from "./ultils/homePage.js";
+import { objectDefault, userLoggedName } from "./ultils/homePage.js";
 
 const servicesForVolunteers = objectDefault();
 
@@ -7,6 +7,8 @@ const btnMenus = document.querySelectorAll(".card-project");
 const areaCardProject = document.querySelector(".area-card-project");
 const areaModal = document.getElementById("area-modal");
 const modalTitle = document.getElementById("exampleModalLabel");
+const nameUserLogged = document.getElementById("nameUserLogged");
+const btnLogout = document.getElementById("logout");
 
 btnMenus.forEach((element) => {
   element.addEventListener("click", () => {
@@ -97,3 +99,10 @@ if (areaCardProject && areaModal) {
     }
   });
 }
+
+btnLogout.addEventListener("click", () => {
+  sessionStorage.removeItem("userActive");
+  location.href = "./index.html";
+});
+
+userLoggedName(nameUserLogged);
