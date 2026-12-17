@@ -196,17 +196,20 @@
         <!---------------------------------------------- Botões para filtros ------------------------------------------------------>
 
         <section class="area-projects">
-          <div class="card-project active">
+          <!-- Identifica este botão como o filtro que mostra todos os projetos. -->
+          <div class="card-project active" data-filtro="todos" role="button" tabindex="0" aria-pressed="true">
             <img src="./images/todos.png" alt="aperto de mão" />
             <p>Todos os projetos</p>
           </div>
 
-          <div class="card-project">
+          <!-- Identifica o tipo de atendimento usado para filtrar os cards. -->
+          <div class="card-project" data-filtro="Criancas e Adolescentes" role="button" tabindex="0" aria-pressed="false">
             <img src="./images/crianca.png" alt="icone de crianças" />
             <p>Criaças e Adolescentes</p>
           </div>
 
-          <div class="card-project">
+          <!-- Identifica o tipo de atendimento usado para filtrar os cards. -->
+          <div class="card-project" data-filtro="Assistencia Social" role="button" tabindex="0" aria-pressed="false">
             <img
               src="./images/assistencia_social.png"
               alt="icone de assistência social"
@@ -214,7 +217,8 @@
             <p>Assistência Social</p>
           </div>
 
-          <div class="card-project">
+          <!-- Identifica o tipo de atendimento usado para filtrar os cards. -->
+          <div class="card-project" data-filtro="Inclusão Social" role="button" tabindex="0" aria-pressed="false">
             <img
               src="./images/inclusao_social.png"
               alt="icone inclusão social"
@@ -222,7 +226,8 @@
             <p>Inclusão Social</p>
           </div>
 
-          <div class="card-project">
+          <!-- Identifica o tipo de atendimento usado para filtrar os cards. -->
+          <div class="card-project" data-filtro="Saúde" role="button" tabindex="0" aria-pressed="false">
             <img src="./images/saude.png" alt="icone saúde" />
             <p>Saúde</p>
           </div>
@@ -231,7 +236,8 @@
         <!---------------------------------------------- Cartões ------------------------------------------------------>
 
         <section class="area-card-project">
-          <div class="card-project">
+          <!-- Define o tipo de atendimento deste projeto para a filtragem. -->
+          <div class="card-project" data-tipo="Criancas e Adolescentes">
             <div class="area-img">
               <img src="./images/projeto-maos.png" alt="Projeto Mãos" />
             </div>
@@ -280,7 +286,8 @@
             </div>
           </div>
 
-          <div class="card-project">
+          <!-- Define o tipo de atendimento deste projeto para a filtragem. -->
+          <div class="card-project" data-tipo="Assistencia Social">
             <div class="area-img">
               <img src="./images/AATAE.png" alt="Projeto AATAE" id="AATAE" />
             </div>
@@ -325,7 +332,8 @@
             </div>
           </div>
 
-          <div class="card-project">
+          <!-- Define o tipo de atendimento deste projeto para a filtragem. -->
+          <div class="card-project" data-tipo="Inclusão Social">
             <div class="area-img">
               <img src="./images/fundação-Ilis.png" alt="Fundação Ilis" />
             </div>
@@ -369,7 +377,8 @@
             </div>
           </div>
 
-          <div class="card-project">
+          <!-- Define o tipo de atendimento deste projeto para a filtragem. -->
+          <div class="card-project" data-tipo="Saúde">
             <div class="area-img">
               <img src="./images/APAE.png" alt="Projeto APAE" id="APAE" />
             </div>

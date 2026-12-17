@@ -1,21 +1,14 @@
 import { renderizarCards } from "./ultils/projectPage.js";
 import { objectDefault, userLoggedName } from "./ultils/homePage.js";
+import { inicializarFiltroProjetos } from "./ultils/projectFilter.js";
 
 const servicesForVolunteers = objectDefault();
 
-const btnMenus = document.querySelectorAll(".card-project");
 const areaCardProject = document.querySelector(".area-card-project");
 const areaModal = document.getElementById("area-modal");
 const modalTitle = document.getElementById("exampleModalLabel");
 const nameUserLogged = document.getElementById("nameUserLogged");
 const btnLogout = document.getElementById("logout");
-
-btnMenus.forEach((element) => {
-  element.addEventListener("click", () => {
-    btnMenus.forEach((el) => el.classList.remove("active"));
-    element.classList.add("active");
-  });
-});
 
 // Mantém o clique (active) funcionando nos cards antigos e nos novos
 if (areaCardProject) {
@@ -30,6 +23,7 @@ if (areaCardProject) {
 }
 
 renderizarCards(areaCardProject);
+inicializarFiltroProjetos();
 
 const normalizarTexto = (texto) =>
   texto

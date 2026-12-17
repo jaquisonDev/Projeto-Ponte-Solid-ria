@@ -34,6 +34,9 @@ export const renderizarCards = (areaCardProject) => {
       const divCardProject = document.createElement("div");
       divCardProject.classList.add("card-project");
 
+      // Guarda o tipo de atendimento no card para que ele possa ser filtrado.
+      divCardProject.dataset.tipo = item.assunto ?? item.titleBadge ?? "";
+
       const divAreaImg = document.createElement("div");
       divAreaImg.classList.add("area-img");
 
