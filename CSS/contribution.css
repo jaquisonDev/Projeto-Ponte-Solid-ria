@@ -111,6 +111,16 @@
   height: auto;
 }
 
+.area-btn-contribution {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.area-btn-contribution #btn-contribution-receipt {
+  display: none;
+}
+
 @media (max-width: 768px) {
   .area-content {
     flex-direction: column;
